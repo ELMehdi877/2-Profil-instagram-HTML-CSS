@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.image {
+    width: 100%;
+    background: linear-gradient(rgb(109, 28, 69), rgb(245, 210, 149));
+    display: flex;
+    justify-content: center;
+
+}
+
+.image img {
+    width: 10rem;
+    border: solid 4px white;
+    border-radius: 100%;
+    position: relative;
+    top: 3rem;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 3rem;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.info h3 {
+    color: grey;
+}
+
+.info p img {
+    width: 1rem;
+
+}
+
+.info .point {
+    background: grey;
+    width: 0.2rem;
+    height: 0.2rem;
+    border-radius: 100%;
+}
+
+.info p {
+    /* background-color: #a20f0f; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.2rem;
+    color: grey;
+}
+
+header  button {
+    width: 90%;
+    height: 2.5rem;
+    border-radius: 20px;
+    background: rgb(26, 152, 249);
+    border: none;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+}
+
+header  button:hover {
+    transform: scale(1.1);
+    transition: .3s;
+    background: aqua;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    align-items: center;
+    padding-bottom: 30px;
+}
+
+.parent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.parent .reseau img{
+    width: 2.5rem;
+}
+.parent .reseau a:hover {
+    transform: scale(1.1);
+    transition: .3s;
+}
+
+.parent h4{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 19px
+}
+
+
+.story img{
+    width: 5rem;
+}
+.story{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 2rem;
+}
+
+.parent h5{
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 16px;
+    color: black;
+
+}
+
+
+.story .homme{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.story .homme img{
+    width: 4rem;
+    border: solid 5px rgb(239, 189, 132);
+    border-radius: 100%;
+}
+.story h5 {
+    font-size: 12px
+}
+.story p {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 10px;
+    color: black;
+}
+
+.reseau{
+    display: flex;
+    gap: 12rem;
+}
+ .story a:hover {
+    transform: scale(1.1);
+    transition: .3s;
+}
+a{
+    text-decoration: none;
+}
